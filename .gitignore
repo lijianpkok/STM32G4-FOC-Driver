@@ -1,0 +1,27 @@
+# Altium Designer - History files
+History/
+
+# Altium Designer - Project Logs
+Project Logs*/
+
+# Altium Designer - Project Outputs
+Project Outputs*/
+
+# Altium Designer - generated files
+*.PrjPcbStructure
+*.XLS
+
+# Altium Designer - preview/backup files
+*.PrjPcb.Zip
+*.SchDoc.Zip
+*.PcbDoc.Zip
+*.SchLib.Zip
+*.PcbLib.Zip
+
+# OS generated files
+Thumbs.db
+$RECYCLE.BIN/
+Desktop.ini
+
+# Windows
+[Dd]esktop.ini
